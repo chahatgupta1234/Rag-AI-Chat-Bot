@@ -1,0 +1,47 @@
+{
+  "name": "rag-multi-user",
+  "version": "1.0.0",
+  "description": "Production-ready Multi-User RAG System",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon --exec node server.js",
+    "test": "jest",
+    "test:security": "npm audit && snyk test",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "RAG",
+    "vector-store",
+    "multi-user",
+    "production"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "@langchain/community": "^0.0.50",
+    "@langchain/google-genai": "^0.0.20",
+    "@langchain/pinecone": "^0.0.5",
+    "@pinecone-database/pinecone": "^1.2.2",
+    "@langchain/textsplitters": "^0.0.20",
+    "express": "^4.18.0",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "express-rate-limit": "^7.0.0",
+    "multer": "^1.4.5",
+    "dotenv": "^16.0.3",
+    "jsonwebtoken": "^9.1.0",
+    "axios": "^1.6.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0",
+    "jest": "^29.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "snyk": "^1.1300.0"
+  }
+}
